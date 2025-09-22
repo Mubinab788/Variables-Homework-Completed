@@ -1,0 +1,11 @@
+#Creating different variables
+m=("2013, 8, September")
+s=("2012, 6, Feburary")
+h=("2012, 3, June")
+j=("2011, 23, July")
+c=("2013, 2, March")
+print(m)
+print(s)
+print(h)
+print(j)
+print(c)
